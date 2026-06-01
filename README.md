@@ -11,5 +11,7 @@
 + 要添加新的条目，你需要在 mkdocs.yml 的 nav 里的对应位置修改，并在 docs 文件夹下添加相应的 .md 文件。
 + 你可以在本地运行 `mkdocs serve` 来检查构建的效果。
 
+现在的项目环境支持 LaTeX 数学公式，参考 /docs/example/latex_demo.md。
+
 ### 致谢：
 项目的灵感和网页风格来源于 [CS 自学指南](https://csdiy.wiki/)。
