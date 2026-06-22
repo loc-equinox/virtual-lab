@@ -57,6 +57,10 @@ nav:
           - 文献知识库: advisors/zhenjiang_hu/literature.md
           - 项目演练场: advisors/zhenjiang_hu/projects.md
           - CStar 使用指南: advisors/zhenjiang_hu/cstar_guide.md
+      - 孙广宇:
+          - 实验室简介: advisors/guangyu_sun/basic_info.md
+          - 文献知识库: advisors/guangyu_sun/literature.md
+          - 项目演练场: advisors/guangyu_sun/projects.md
   - 示例:
       - LaTeX 数学公式示例: example/latex_demo.md
       - 实验室简介: example/basic_info.md
